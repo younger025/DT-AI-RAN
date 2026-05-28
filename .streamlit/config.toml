@@ -1,0 +1,12 @@
+[theme]
+base="light"
+primaryColor="#175CD3"
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#F8FAFC"
+textColor="#101828"
+font="sans serif"
+
+[server]
+headless=true
+enableCORS=false
+enableXsrfProtection=false
